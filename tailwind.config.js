@@ -14,9 +14,9 @@ export default {
         ink: '#4A3F3B',
       },
       fontFamily: {
-        serif: ['"Playfair Display"', 'Georgia', 'serif'],
-        sans: ['"DM Sans"', 'sans-serif'],
-        script: ['"Dancing Script"', 'cursive'],
+        serif: ['Inter', 'sans-serif'],
+        sans: ['Inter', 'sans-serif'],
+        script: ['Inter', 'sans-serif'],
       },
     },
   },

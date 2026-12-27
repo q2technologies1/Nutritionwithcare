@@ -19,41 +19,42 @@ export default function ProgramsSection({ onSelectProgram }) {
           </p>
         </div>
 
-        <div className="divide-y divide-berry/10">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12 pt-10">
           {PROGRAMS.map((program) => (
-            <div
+            <article
               key={program.number}
-              className="py-8 grid grid-cols-1 md:grid-cols-12 gap-6 items-center group"
+              className="group"
             >
-              <span className="font-serif italic text-2xl text-roseAccent md:col-span-1">
-                {program.number}
-              </span>
-              <div className="md:col-span-3 overflow-hidden bg-blushDark aspect-[16/10]">
+              <div className="overflow-hidden rounded-sm bg-blushDark aspect-[1.4/1]">
                 <img
                   src={program.image}
                   alt={program.title}
                   loading="lazy"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
-              <div className="md:col-span-6">
-                <h3 className="font-serif text-2xl text-berry">{program.title}</h3>
-                <div
-                  className={`w-12 h-[2px] my-2.5 ${
-                    program.accent === 'olive' ? 'bg-olive' : 'bg-roseAccent'
+              <div className="relative mx-4 -mt-12 min-h-[17rem] rounded-sm border border-berry/10 bg-white px-6 py-7 text-center shadow-lg shadow-ink/5 sm:px-8">
+                <p
+                  className={`text-xs font-semibold uppercase tracking-[0.16em] ${
+                    program.accent === 'olive' ? 'text-olive' : 'text-roseAccent'
                   }`}
-                />
-                <p className="text-sm text-ink/80 leading-relaxed">{program.description}</p>
-              </div>
-              <div className="md:col-span-2 md:text-right">
+                >
+                  {program.number} <span className="mx-1.5 text-ink/40">•</span> Nutrition Program
+                </p>
+                <h3 className="mt-4 text-xl font-semibold leading-snug text-berry">
+                  {program.title}
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed text-ink/80">
+                  {program.description}
+                </p>
                 <button
                   onClick={() => onSelectProgram(program.title)}
-                  className="text-xs uppercase tracking-[0.18em] text-berry hover:text-roseAccent border-b border-berry/30 pb-1 transition-colors"
+                  className="mt-6 inline-flex min-h-12 items-center justify-center gap-3 rounded-sm bg-berryDark px-7 text-sm font-semibold text-white transition-colors hover:bg-berry"
                 >
-                  Inquire &rarr;
+                  Book Now <span aria-hidden="true">&rarr;</span>
                 </button>
               </div>
-            </div>
+            </article>
           ))}
         </div>
       </div>

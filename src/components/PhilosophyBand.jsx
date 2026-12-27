@@ -17,7 +17,7 @@ export default function PhilosophyBand() {
         </div>
 
         <div className="lg:col-span-7 lg:pl-8">
-          <span className="font-script text-3xl text-petal">Our Philosophy</span>
+          <span className="font-script text-xl sm:text-2xl text-petal">Our Philosophy</span>
           <h2 className="mt-2 font-serif text-3xl sm:text-5xl leading-tight">
             Healthy Eating Should Feel Like Self-Care, Never Punishment.
           </h2>

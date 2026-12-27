@@ -11,7 +11,7 @@ export default function OliveFeatureBand() {
           />
         </div>
         <div className="lg:col-span-6 lg:pl-8">
-          <span className="font-script text-3xl text-blush/90">Start Simple</span>
+          <span className="font-script text-xl sm:text-2xl text-blush/90">Start Simple</span>
           <h2 className="mt-2 font-serif text-3xl sm:text-5xl leading-tight">
             Small Daily Shifts Create Meaningful Change
           </h2>
