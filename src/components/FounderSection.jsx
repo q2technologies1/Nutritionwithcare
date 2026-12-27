@@ -15,11 +15,11 @@ export default function FounderSection() {
             one-size-fits-all plans.
           </p>
           <p className="mt-4 text-sm leading-relaxed text-ink/80 sm:text-base">
-            At Nutrition With Care, we take things one step at a time, making room for the foods you
-            enjoy and the routines that make healthy habits feel sustainable.
+            At fitt_ora, we take things one step at a time, making room for the foods you enjoy and
+            the routines that make healthy habits feel sustainable.
           </p>
           <a
-            href="#book"
+            href="/contact"
             className="mt-8 inline-flex items-center gap-3 bg-berryDark px-8 py-4 text-xs font-semibold uppercase tracking-[0.18em] text-white transition-colors hover:bg-berry"
           >
             Book an Appointment <span aria-hidden="true">&rarr;</span>

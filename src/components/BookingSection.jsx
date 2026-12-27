@@ -24,7 +24,7 @@ export default function BookingSection({ selectedProgram, onWhatsApp }) {
     );
 
     if (WHATSAPP_NUMBER) {
-      const msg = `Hi Nutrition With Care!\nName: ${form.name.trim()}\nPhone: ${form.phone.trim()}\nProgram: ${form.service}\nPreferred Date: ${form.date || 'Flexible'}\nNotes: ${form.notes.trim() || 'None'}`;
+      const msg = `Hi fitt_ora!\nName: ${form.name.trim()}\nPhone: ${form.phone.trim()}\nService: ${form.service}\nPreferred Date: ${form.date || 'Flexible'}\nNotes: ${form.notes.trim() || 'None'}`;
       onWhatsApp(msg);
     }
 
@@ -45,15 +45,15 @@ export default function BookingSection({ selectedProgram, onWhatsApp }) {
             <div>
               <span className="font-script text-3xl text-petal">Let’s Connect</span>
               <h2 className="mt-2 font-serif text-3xl sm:text-4xl leading-snug">
-                Begin Your Wellness Journey
+                Transform Your Health Naturally
               </h2>
               <p className="mt-4 text-sm text-blush/80 leading-relaxed">
-                Share your goals and preferred time. We’ll reach out to schedule your personalized
-                nutrition consultation.
+                Share your goals and preferred time. Our team will reach out to discuss personalized
+                nutrition and lifestyle guidance.
               </p>
             </div>
             <div className="mt-10 pt-6 border-t border-blush/20 text-xs uppercase tracking-[0.18em] text-petal">
-              Nutrition With Care &nbsp;•&nbsp; Your Health, Our Priority!
+              fitt_ora &nbsp;•&nbsp; Nourish. Balance. Thrive.
             </div>
           </div>
 
@@ -90,7 +90,7 @@ export default function BookingSection({ selectedProgram, onWhatsApp }) {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
               <div>
                 <label className="block text-[11px] uppercase tracking-[0.16em] text-ink/70 mb-1.5">
-                  Program Interest
+                  Service Interest
                 </label>
                 <select
                   value={form.service}

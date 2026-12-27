@@ -10,12 +10,12 @@ export default function ProgramsSection({ onSelectProgram }) {
               Tailored Plans
             </span>
             <h2 className="mt-2 font-serif text-3xl sm:text-5xl text-berry">
-              Signature Programs
+              Nutrition &amp; Lifestyle Services
             </h2>
           </div>
           <p className="text-sm text-ink/75 max-w-md">
-            Practical, home-friendly meal guidance designed to fit your culture, schedule, and
-            preferences.
+            Personalized guidance for weight management, PCOS/PMOS, thyroid, diabetes, and everyday
+            wellness.
           </p>
         </div>
 
@@ -53,6 +53,12 @@ export default function ProgramsSection({ onSelectProgram }) {
                 >
                   Book Now <span aria-hidden="true">&rarr;</span>
                 </button>
+                <a
+                  href={`/services/${program.slug}`}
+                  className="mt-4 block text-xs font-semibold uppercase tracking-[0.16em] text-berry underline decoration-berry/30 underline-offset-4 hover:text-roseAccent"
+                >
+                  View Service Details
+                </a>
               </div>
             </article>
           ))}

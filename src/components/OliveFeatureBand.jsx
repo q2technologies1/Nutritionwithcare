@@ -20,7 +20,7 @@ export default function OliveFeatureBand() {
             energy, we guide you step-by-step with clarity and encouragement.
           </p>
           <a
-            href="#book"
+            href="/contact"
             className="mt-8 inline-block bg-berryDark hover:bg-berry text-blush text-xs uppercase tracking-[0.2em] px-8 py-4 transition-colors"
           >
             Schedule a Call

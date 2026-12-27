@@ -38,25 +38,25 @@ export default function Hero() {
       <div className="relative z-10 mx-auto w-full max-w-7xl px-4 py-16 text-left text-blush sm:px-8">
         <div className="max-w-4xl">
           <p className="font-script text-2xl sm:text-3xl text-petal mb-3">
-            Your Health, Our Priority!
+            Personalized Nutrition &amp; Lifestyle Guidance
           </p>
           <h1 className="font-serif text-4xl sm:text-6xl lg:text-7xl leading-[1.1] tracking-tight">
-            Nourish Your Body, <br className="hidden sm:block" />
-            <span className="italic font-normal">Transform Your Life</span>
+            Transform Your Health <br className="hidden sm:block" />
+            <span className="italic font-normal">Naturally</span>
           </h1>
           <p className="mt-6 max-w-2xl text-sm sm:text-base text-blush/90 leading-relaxed">
-            Thoughtful, sustainable nutrition plans built around real food, your daily routine, and
-            long-term wellness—without extreme restrictions.
+            No crash diets—just sustainable, nourishing food habits and personalized guidance shaped
+            around your lifestyle.
           </p>
           <div className="mt-9 flex flex-col items-start gap-4 sm:flex-row">
             <a
-              href="#programs"
+              href="/services"
               className="w-full bg-roseAccent hover:bg-berry text-white text-xs uppercase tracking-[0.2em] px-8 py-4 transition-colors sm:w-auto"
             >
-              Explore Programs
+              Explore Services
             </a>
             <a
-              href="#book"
+              href="/contact"
               className="w-full border border-blush/60 hover:bg-blush hover:text-berryDark text-blush text-xs uppercase tracking-[0.2em] px-8 py-4 transition-colors sm:w-auto"
             >
               Book Your Consultation

@@ -4,38 +4,38 @@ const REASONS = [
   {
     icon: Heart,
     color: 'text-roseAccent',
-    title: 'Compassionate Guidance',
-    text: 'Zero guilt around food—just calm, supportive structure.',
+    title: 'Customized Meal Plans',
+    text: 'Plans shaped around your goals, food preferences, and routine.',
   },
   {
     icon: Droplets,
     color: 'text-olive',
-    title: 'Whole-Food Focus',
-    text: 'Emphasis on seasonal produce, protein, and fiber.',
+    title: 'Indian Home-Based Foods',
+    text: 'Familiar ingredients and realistic meals for everyday life.',
   },
   {
     icon: ClipboardList,
     color: 'text-roseAccent',
-    title: 'Clear Weekly Plans',
-    text: 'Easy-to-follow meal templates tailored to your week.',
+    title: 'Easy & Practical Diets',
+    text: 'Clear meal ideas that work with your schedule.',
   },
   {
     icon: Clock,
     color: 'text-olive',
-    title: 'Flexible Timing',
-    text: 'Meal suggestions designed for busy work or study days.',
+    title: 'Continuous Support',
+    text: 'Guidance and check-ins as you build consistent habits.',
   },
   {
     icon: Users,
     color: 'text-roseAccent',
-    title: '1-on-1 Attention',
-    text: 'Personal follow-ups to refine goals at your pace.',
+    title: 'Lifestyle-Focused',
+    text: 'A flexible approach that considers your daily needs.',
   },
   {
     icon: Check,
     color: 'text-olive',
-    title: 'Lasting Habits',
-    text: 'Tools to stay consistent long after your plan ends.',
+    title: 'Balanced Nutrition',
+    text: 'Sustainable food habits, not crash diets or rigid rules.',
   },
 ];
 
@@ -48,7 +48,7 @@ export default function WhyChooseUs() {
             How We Work
           </span>
           <h2 className="mt-2 font-serif text-3xl sm:text-4xl text-berry">
-            Why Nutrition With Care
+            Why fitt_ora
           </h2>
         </div>
 

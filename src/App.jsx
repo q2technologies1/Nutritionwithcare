@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { WHATSAPP_NUMBER } from './data/nutritionData';
+import { PROGRAMS, WHATSAPP_NUMBER } from './data/nutritionData';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import ProgramsSection from './components/ProgramsSection';
@@ -14,9 +14,23 @@ import TestimonialsSection from './components/TestimonialsSection';
 import Footer from './components/Footer';
 import LightboxModal from './components/LightboxModal';
 import WhatsAppButton from './components/WhatsAppButton';
+import AboutPage from './pages/AboutPage';
+import ContactPage from './pages/ContactPage';
+import NotFoundPage from './pages/NotFoundPage';
+import ServiceDetailPage from './pages/ServiceDetailPage';
+import ServicesPage from './pages/ServicesPage';
 
 export default function App() {
-  const [selectedProgram, setSelectedProgram] = useState('');
+  const pathname = window.location.pathname.replace(/\/+$/, '') || '/';
+  const serviceMatch = pathname.match(/^\/services\/([^/]+)$/);
+  const currentService = serviceMatch
+    ? PROGRAMS.find((program) => program.slug === serviceMatch[1])
+    : null;
+  const requestedService = new URLSearchParams(window.location.search).get('service');
+  const requestedProgram = PROGRAMS.find(
+    (program) => program.slug === requestedService || program.title === requestedService
+  );
+  const [selectedProgram, setSelectedProgram] = useState(requestedProgram?.title || '');
   const [lightboxItem, setLightboxItem] = useState(null);
 
   const handleSelectProgram = (programTitle) => {
@@ -28,7 +42,7 @@ export default function App() {
   const handleWhatsApp = (customMessage) => {
     const msg =
       customMessage ||
-      'Hi Nutrition With Care! I would like to book a nutrition consultation.';
+      'Hi fitt_ora! I would like to book a nutrition consultation.';
     if (WHATSAPP_NUMBER) {
       window.open(
         `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`,
@@ -45,19 +59,33 @@ export default function App() {
     <div className="min-h-screen bg-blush text-ink">
       <Navbar />
       <main>
-        <Hero />
-        <ProgramsSection onSelectProgram={handleSelectProgram} />
-        <FocusAreas />
-        <PhilosophyBand />
-        <FounderSection />
-        <WhyChooseUs />
-        <OliveFeatureBand />
-        <MealGallery onOpenLightbox={setLightboxItem} />
-        <BookingSection
-          selectedProgram={selectedProgram}
-          onWhatsApp={handleWhatsApp}
-        />
-        <TestimonialsSection />
+        {pathname === '/' ? (
+          <>
+            <Hero />
+            <ProgramsSection onSelectProgram={handleSelectProgram} />
+            <FocusAreas />
+            <PhilosophyBand />
+            <FounderSection />
+            <WhyChooseUs />
+            <OliveFeatureBand />
+            <MealGallery onOpenLightbox={setLightboxItem} />
+            <BookingSection
+              selectedProgram={selectedProgram}
+              onWhatsApp={handleWhatsApp}
+            />
+            <TestimonialsSection />
+          </>
+        ) : pathname === '/about' ? (
+          <AboutPage />
+        ) : pathname === '/services' ? (
+          <ServicesPage />
+        ) : pathname === '/contact' ? (
+          <ContactPage selectedProgram={selectedProgram} onWhatsApp={handleWhatsApp} />
+        ) : serviceMatch && currentService ? (
+          <ServiceDetailPage program={currentService} />
+        ) : (
+          <NotFoundPage />
+        )}
       </main>
       <Footer />
       <LightboxModal

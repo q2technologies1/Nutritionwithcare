@@ -8,18 +8,17 @@ export default function Navbar() {
   return (
     <>
       <div className="bg-berryDark text-blush text-[11px] uppercase tracking-[0.22em] py-2 text-center px-4">
-        Your Health, Our Priority! &nbsp;•&nbsp; Personalized Nutrition &amp; Holistic Wellness
+        Transform Your Health Naturally &nbsp;•&nbsp; Personalized Nutrition &amp; Lifestyle Guidance
       </div>
 
       <header className="sticky top-0 z-40 bg-blush/95 backdrop-blur-md border-b border-berry/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-8 h-16 sm:h-20 flex items-center justify-between">
-          {/* Swap this wordmark with <img src="/logo.jpeg" alt="Nutrition With Care" className="h-12 w-12 rounded-full object-cover" /> if desired */}
-          <a href="#top" className="flex flex-col leading-none select-none">
+          <a href="/" className="flex flex-col leading-none select-none">
             <span className="font-serif text-xl sm:text-2xl font-semibold text-berry tracking-wide">
-              Nutrition
+              fitt_ora
             </span>
-            <span className="font-script text-lg sm:text-xl text-roseAccent -mt-1 ml-1">
-              With Care
+            <span className="text-[9px] uppercase tracking-[0.18em] text-olive mt-1 ml-1">
+              Nourish. Balance. Thrive.
             </span>
           </a>
 
@@ -33,7 +32,7 @@ export default function Navbar() {
 
           <div className="flex items-center gap-3">
             <a
-              href="#book"
+              href="/contact"
               className="hidden sm:inline-flex items-center justify-center bg-berry hover:bg-berryDark text-white text-[11px] uppercase tracking-[0.18em] px-5 py-2.5 transition-colors"
             >
               Book Consultation
@@ -61,7 +60,7 @@ export default function Navbar() {
               </a>
             ))}
             <a
-              href="#book"
+              href="/contact"
               onClick={() => setOpen(false)}
               className="inline-block bg-berry text-white px-5 py-2.5 mt-2"
             >
