@@ -1,5 +1,4 @@
 import BookingSection from '../components/BookingSection';
-import PageHero from '../components/PageHero';
 import Reveal from '../components/Reveal';
 import {
   INSTAGRAM_HANDLE,
@@ -13,10 +12,28 @@ import { Instagram, MessageCircle, Phone, Clock3 } from 'lucide-react';
 export default function ContactPage({ selectedProgram, onWhatsApp }) {
   return (
     <>
-      <PageHero
-        title="Let’s plan your next step"
-        image="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1800&q=85"
-      />
+      <section className="relative isolate flex min-h-[380px] items-center justify-center overflow-hidden px-4 py-16 text-center text-white sm:min-h-[460px] sm:px-8">
+        <img
+          src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=2200&q=85"
+          alt=""
+          aria-hidden="true"
+          className="absolute inset-0 -z-20 h-full w-full object-cover"
+        />
+        <div className="absolute inset-0 -z-10 bg-[#bd7658]/75" />
+        <div className="hero-enter mx-auto w-full max-w-6xl">
+          <div className="flex items-center justify-center gap-4 sm:gap-6">
+            <span className="h-px flex-1 bg-white/90" aria-hidden="true" />
+            <h1 className="shrink-0 font-serif text-xl font-medium leading-tight sm:text-2xl lg:text-3xl">
+              We’re Here to Help.
+            </h1>
+            <span className="h-px flex-1 bg-white/90" aria-hidden="true" />
+          </div>
+          <p className="mx-auto mt-6 max-w-4xl text-xs leading-relaxed text-white/95 sm:mt-8 sm:text-sm lg:text-base">
+            Have a question about our services, need help with a consultation, or want to learn more
+            about Nutrition with Care? We’d love to hear from you.
+          </p>
+        </div>
+      </section>
 
       <section className="bg-white py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-8">
