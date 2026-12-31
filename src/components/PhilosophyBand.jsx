@@ -22,7 +22,7 @@ export default function PhilosophyBand() {
             Healthy Eating Should Feel Like Self-Care, Never Punishment.
           </h2>
           <p className="mt-5 text-sm sm:text-base text-blush/80 leading-relaxed max-w-2xl">
-            At fitt_ora, we focus on gentle, realistic changes that respect your food preferences
+            At Nutrition with Care, we focus on gentle, realistic changes that respect your food preferences
             and daily routine. Instead of crash diets, we help you build balanced habits that can
             last.
           </p>

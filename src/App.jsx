@@ -19,6 +19,7 @@ import ContactPage from './pages/ContactPage';
 import NotFoundPage from './pages/NotFoundPage';
 import ServiceDetailPage from './pages/ServiceDetailPage';
 import ServicesPage from './pages/ServicesPage';
+import PackagesPage from './pages/PackagesPage';
 
 export default function App() {
   const pathname = window.location.pathname.replace(/\/+$/, '') || '/';
@@ -42,7 +43,7 @@ export default function App() {
   const handleWhatsApp = (customMessage) => {
     const msg =
       customMessage ||
-      'Hi fitt_ora! I would like to book a nutrition consultation.';
+      'Hi Nutrition with Care! I would like to book a nutrition consultation.';
     if (WHATSAPP_NUMBER) {
       window.open(
         `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`,
@@ -79,6 +80,8 @@ export default function App() {
           <AboutPage />
         ) : pathname === '/services' ? (
           <ServicesPage />
+        ) : pathname === '/packages' ? (
+          <PackagesPage />
         ) : pathname === '/contact' ? (
           <ContactPage selectedProgram={selectedProgram} onWhatsApp={handleWhatsApp} />
         ) : serviceMatch && currentService ? (

@@ -24,7 +24,7 @@ export default function BookingSection({ selectedProgram, onWhatsApp }) {
     );
 
     if (WHATSAPP_NUMBER) {
-      const msg = `Hi fitt_ora!\nName: ${form.name.trim()}\nPhone: ${form.phone.trim()}\nService: ${form.service}\nPreferred Date: ${form.date || 'Flexible'}\nNotes: ${form.notes.trim() || 'None'}`;
+      const msg = `Hi Nutrition with Care!\nName: ${form.name.trim()}\nPhone: ${form.phone.trim()}\nService: ${form.service}\nPreferred Date: ${form.date || 'Flexible'}\nNotes: ${form.notes.trim() || 'None'}`;
       onWhatsApp(msg);
     }
 
@@ -53,7 +53,7 @@ export default function BookingSection({ selectedProgram, onWhatsApp }) {
               </p>
             </div>
             <div className="mt-10 pt-6 border-t border-blush/20 text-xs uppercase tracking-[0.18em] text-petal">
-              fitt_ora &nbsp;•&nbsp; Nourish. Balance. Thrive.
+              Nutrition with Care &nbsp;•&nbsp; Nourish. Balance. Thrive.
             </div>
           </div>
 

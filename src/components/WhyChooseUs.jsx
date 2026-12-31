@@ -48,7 +48,7 @@ export default function WhyChooseUs() {
             How We Work
           </span>
           <h2 className="mt-2 font-serif text-3xl sm:text-4xl text-berry">
-            Why fitt_ora
+            Why Nutrition with Care
           </h2>
         </div>
 

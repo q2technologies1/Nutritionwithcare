@@ -15,7 +15,7 @@ export default function FounderSection() {
             one-size-fits-all plans.
           </p>
           <p className="mt-4 text-sm leading-relaxed text-ink/80 sm:text-base">
-            At fitt_ora, we take things one step at a time, making room for the foods you enjoy and
+            At Nutrition with Care, we take things one step at a time, making room for the foods you enjoy and
             the routines that make healthy habits feel sustainable.
           </p>
           <a

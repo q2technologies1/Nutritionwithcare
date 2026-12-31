@@ -1,13 +1,14 @@
 export const WHATSAPP_NUMBER = '918264099670';
 export const PHONE_NUMBER = '8264099670';
 export const PHONE_DISPLAY = '+91 82640 99670';
-export const INSTAGRAM_HANDLE = '@fitt_ora';
-export const INSTAGRAM_URL = 'https://www.instagram.com/fitt_ora/';
+export const INSTAGRAM_HANDLE = '@nutrition.with.care';
+export const INSTAGRAM_URL = 'https://www.instagram.com/nutrition.with.care/';
 
 export const NAV_LINKS = [
   { label: 'Home', href: '/' },
   { label: 'About', href: '/about' },
   { label: 'Services', href: '/services' },
+  { label: 'Packages', href: '/packages' },
   { label: 'Contact', href: '/contact' },
 ];
 

@@ -1,33 +1,28 @@
 import { PROGRAMS } from '../data/nutritionData';
+import PageHero from '../components/PageHero';
+import Reveal from '../components/Reveal';
 
 export default function ServicesPage() {
   return (
     <>
-      <section className="bg-berryDark py-16 text-blush sm:py-24">
-        <div className="mx-auto max-w-7xl px-4 sm:px-8">
-          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-petal">
-            Services
-          </p>
-          <h1 className="mt-3 max-w-3xl text-4xl font-semibold leading-tight sm:text-6xl">
-            Personalized guidance for your goals
-          </h1>
-          <p className="mt-5 max-w-2xl text-sm leading-relaxed text-blush/80 sm:text-base">
-            Choose a focus area to learn more. Every plan is customized around your lifestyle,
-            preferences, and the guidance of your healthcare professional where relevant.
-          </p>
-        </div>
-      </section>
+      <PageHero
+        eyebrow="What we offer"
+        title="Personalized guidance for your goals"
+        description="Choose a focus area to learn more. Every plan is customized around your lifestyle, preferences, and the guidance of your healthcare professional where relevant."
+        image="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1800&q=85"
+      />
 
       <section className="bg-blush py-16 sm:py-24">
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-x-8 gap-y-12 px-4 sm:grid-cols-2 sm:px-8 lg:grid-cols-3">
-          {PROGRAMS.map((program) => (
-            <article key={program.slug} className="group">
+          {PROGRAMS.map((program, index) => (
+            <Reveal key={program.slug} delay={(index % 3) * 100}>
+            <article className="group h-full overflow-hidden rounded-sm border border-berry/10 bg-white shadow-[0_16px_40px_rgba(59,21,32,0.07)] transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_24px_50px_rgba(59,21,32,0.12)]">
               <a href={`/services/${program.slug}`} className="block overflow-hidden bg-blushDark">
                 <img
                   src={program.image}
                   alt=""
                   loading="lazy"
-                  className="aspect-[1.4/1] w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  className="aspect-[1.4/1] w-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
               </a>
               <div className="border border-berry/10 bg-white p-6">
@@ -48,6 +43,7 @@ export default function ServicesPage() {
                 </a>
               </div>
             </article>
+            </Reveal>
           ))}
         </div>
       </section>

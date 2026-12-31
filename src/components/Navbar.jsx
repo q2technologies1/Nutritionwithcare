@@ -15,7 +15,7 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-4 sm:px-8 h-16 sm:h-20 flex items-center justify-between">
           <a href="/" className="flex flex-col leading-none select-none">
             <span className="font-serif text-xl sm:text-2xl font-semibold text-berry tracking-wide">
-              fitt_ora
+              Nutrition with Care
             </span>
             <span className="text-[9px] uppercase tracking-[0.18em] text-olive mt-1 ml-1">
               Nourish. Balance. Thrive.

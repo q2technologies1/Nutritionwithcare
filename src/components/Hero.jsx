@@ -36,7 +36,7 @@ export default function Hero() {
       <div className="absolute inset-0 bg-gradient-to-r from-berryDark/90 via-berryDark/65 to-berryDark/15" />
 
       <div className="relative z-10 mx-auto w-full max-w-7xl px-4 py-16 text-left text-blush sm:px-8">
-        <div className="max-w-4xl">
+        <div className="hero-enter max-w-4xl">
           <p className="font-script text-2xl sm:text-3xl text-petal mb-3">
             Personalized Nutrition &amp; Lifestyle Guidance
           </p>
@@ -61,6 +61,20 @@ export default function Hero() {
             >
               Book Your Consultation
             </a>
+          </div>
+          <div className="mt-10 grid max-w-2xl grid-cols-3 divide-x divide-blush/25 border-t border-blush/25 pt-5">
+            <div>
+              <p className="text-2xl font-semibold text-white sm:text-3xl">4+</p>
+              <p className="mt-1 text-[10px] uppercase tracking-[0.14em] text-blush/70">Years experience</p>
+            </div>
+            <div className="pl-4 sm:pl-6">
+              <p className="text-2xl font-semibold text-white sm:text-3xl">400+</p>
+              <p className="mt-1 text-[10px] uppercase tracking-[0.14em] text-blush/70">Clients supported</p>
+            </div>
+            <div className="pl-4 sm:pl-6">
+              <p className="text-2xl font-semibold text-white sm:text-3xl">Certified</p>
+              <p className="mt-1 text-[10px] uppercase tracking-[0.14em] text-blush/70">Dietitian guidance</p>
+            </div>
           </div>
         </div>
       </div>
